@@ -20,12 +20,6 @@ keeper is a Claude skill that organizes your Spotify library. It goes through yo
 - Claude with the **Spotify connector** connected and turned on for the chat.
 - The connector signed into **the Spotify account that owns your playlists**.
 
-## Install
-
-**Claude app:** download this repo as a zip, then go to **Plugins → Add → Upload plugin** and choose the zip.
-
-**Claude Code:** copy `skills/keeper` into your `~/.claude/skills/` folder.
-
 ## Try it
 
 - "Sort my liked songs into my playlists"
