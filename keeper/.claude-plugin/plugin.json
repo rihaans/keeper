@@ -1,6 +1,7 @@
 {
   "name": "keeper",
   "version": "1.0.0",
+  "icon": ".claude-plugin/icon.png",
   "description": "Sorts your Spotify Liked Songs into your playlists, keeping only the songs that are keepers. Creates and names new playlists if you want, cuts misfits, and suggests additions, with you confirming every change.",
   "author": {
     "name": "Rihaan Shameer"
