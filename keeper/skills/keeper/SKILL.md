@@ -27,7 +27,7 @@ Warm, quick, a little cheeky, like a friend with great taste who's honest about 
 
 - The **Spotify connector** connected and enabled for the chat. Tools used: `search`, `query_catalog`, `get_collection_items`, `get_entity`, `add_playlist_items`, `remove_playlist_items`, `create_playlist`, `save_to_library`, `update_playlist_details` (tool name prefixes vary by host).
 - The connector signed into **the same Spotify account that owns the playlists**.
-- Bash or Python for consolidating large result files, if available. Without it, work page by page.
+- A code tool for combining large result files, if available. Without one, work page by page.
 
 ## Step 0: Preflight (always first)
 
@@ -35,7 +35,7 @@ Warm, quick, a little cheeky, like a friend with great taste who's honest about 
 2. **Check the account.** Read the creator name on Liked Songs, and on any playlist the user names, so you know which account the connector is using.
 3. **Check edit access.** A playlist the user owns should show `can_edit_items: true`. If it shows `false`, or a write fails with "requires additional permissions" or `NOT_PERMITTED`, the connector is missing playlist-edit permission or is signed into a different Spotify account. Tell the user plainly and give these steps:
    - Open open.spotify.com in the browser. If it's logged into a different account, log out.
-   - In Claude: Settings → Connectors → Spotify → Disconnect, then Connect again.
+   - In Claude's connector list, disconnect Spotify, then connect it again.
    - On the Spotify login page, check the account name. Use "Not you?" if it's wrong.
    - Approve the permissions, including editing playlists.
    - Afterwards, re-check `can_edit_items` with `get_entity` before changing anything.
